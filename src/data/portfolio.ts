@@ -68,7 +68,7 @@ export const navItems = navIts;
 
 export const personalInfo: PersonalInfo = {
   name: "Shalem Sam Raj Tara",
-  role: "Systems Engineer | Full Stack Developer",
+  role: "Senior Systems Engineer | Full Stack Developer",
   bio: `Experienced Full Stack Web Developer proficient in both frontend and backend in javascript. Skilled in building scalable, responsive applications with strong user experience. Passionate about learning new technologies and delivering high-quality solutions.`,
   location: "Vizianagaram, India",
   email: "tshalemsamraj@gmail.com",
@@ -186,7 +186,7 @@ export const projects: Project[] = [
 export const experiences: Experience[] = [
   {
     id: "exp1",
-    role: "Systems Engineer",
+    role: "Senior Systems Engineer",
     company: "Infosys Ltd",
     duration: "Jan 2022 - Present",
     description:
